@@ -1,0 +1,59 @@
+CreativeOS SEO Intelligence Engine
+Codvo.ai (Case Study Sampe- AI Automation)
+### SCORE SUMMARY 
+
+| Pillar | Score | Status |
+| :--- | :--- | :--- |
+| **AEO** (Answer Engine Optimization) | 64 / 100 | **Weak** |
+| **GEO** (Geographic Optimization) | 30 / 100 | **Weak** |
+| **SXO** (Search Experience Optimization) | 40 / 100 | **Critical Failure** |
+| **Technical SEO** | 55 / 100 | **Weak** |
+| **Content Authority** | 75 / 100 | **Moderate** |
+| **Trust & Brand** | 90 / 100 | **Strong** |
+
+---
+
+### SCORE BREAKDOWN
+
+#### AEO Score: 64 / 100
+
+*   ❌ Direct answer missing in first 120 words. Content focuses on "Partnerships," not definition of "AI Engineering Services."
+*   ⚠ H2 headings not question-based for the primary keyword. Headings focus on *Partnership* value proposition.
+*   ❌ No FAQ, HowTo, or Question-based schema detected.
+*   Impact: HIGH
+
+#### GEO Score: 30 / 100
+
+*   ❌ No explicit "India" or city-level entity detected in the main content or footer.
+*   ❌ Missing detectable NAP (Name, Address, Phone) data for local signal validation. Only `info@codvo.ai` email detected.
+*   ❌ No Local Business or geo-relevant schema detected.
+*   Impact: HIGH
+
+#### SXO Score: 40 / 100
+
+*   ❌ Intent Conflict. Primary keyword (AI Engineering Services - a service search) lands on the Partnership page. This is a severe user expectation mismatch.
+*   ✅ Commercial CTA detected ("Partner with us," "Let’s Collaborate"). Intent alignment is confirmed for the B2B stage.
+*   ✅ Visual Hierarchy is segmented effectively with clear H2 headings.
+*   Impact: HIGH (due to keyword-to-page-topic mismatch)
+
+#### Technical SEO Score: 55 / 100
+
+*   ❌ Missing Title Tag (Not detected in source extraction).
+*   ❌ Missing Meta Description (Not detected in source extraction).
+*   ✅ H1 detected: "Powerful Partnerships, Limitless Possibilities" (1 instance).
+*   ❌ Missing Alt Text validation for visual assets (cannot confirm accessibility).
+*   Impact: HIGH (Metadata failure affects click-through rate and index targeting)
+
+#### Content Authority Score: 75 / 100
+
+*   ❌ Primary Keyword Visibility Low. "AI Engineering Services" is not in the H1 or first 120 words.
+*   ✅ Strong Semantic Density. Related terms (AI, ML, Databricks, NVIDIA) are highly present.
+*   ✅ Strong Third-Party Authority Signals. Explicit partnership mentions with AWS, Azure, Google Cloud.
+*   Impact: MEDIUM
+
+#### Trust & Brand Score: 90 / 100
+
+*   ✅ Brand Name `Codvo.ai` detected consistently.
+*   ✅ Full Corporate Transparency detected via links to About, Our Team, and Contact Us.
+*   ✅ Copyright 2025 detected in footer.
+*   Impact: LOW
